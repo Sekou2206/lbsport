@@ -1,4 +1,4 @@
-var RECEPTION = "";
+var RECEPTION = "lbsport1213@gmail.com";
 
 (function(){
   var form=document.getElementById('cform');
@@ -83,6 +83,6 @@ var RECEPTION = "";
         form.innerHTML='<div class="sent"><svg style="width:28px;height:28px;color:var(--gold);flex:none"><use href="#tick"/></svg><div><b>Merci '+name+'</b><p>Ta demande est bien arrivée chez LB Sport. L\'équipe revient vers toi sous 48 heures.</p></div></div>';
         form.scrollIntoView({behavior:'smooth',block:'center'});
       })
-      .catch(function(){btn.disabled=false;hint.textContent='L\'envoi n\'a pas marché. Vérifie ta connexion et réessaie, ou écris nous sur Instagram.'});
+      .catch(function(){btn.disabled=false;hint.textContent='L\'envoi n\'a pas marché. Vérifie ta connexion et réessaie, ou écris nous à lbsport1213@gmail.com.'});
   });
 })();
