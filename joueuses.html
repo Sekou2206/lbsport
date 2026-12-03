@@ -27,7 +27,7 @@
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="LB Sport, accueil">
-      <svg class="crest"><use href="#crest"/></svg>
+      <img class="crest" src="img/logo-mark.png" alt="">
       <b>LB SPORT</b>
     </a>
     <nav class="links" aria-label="Navigation principale">
@@ -59,7 +59,7 @@
     <div class="wrap">
       <p class="tag">Catalogue</p>
       <h1 class="h-l">Nos <span class="gold">joueuses</span></h1>
-      <p class="p" style="max-width:30em">Les joueuses actuellement à l'agence, les jeunes que nous suivons et celles qui sont passées par LB Sport.</p>
+      <p class="p" style="max-width:30em">Trois catégories : les joueuses actuellement à l'agence, les jeunes que nous suivons et celles qui sont passées par LB Sport.</p>
     </div>
     <span class="ghost-num" aria-hidden="true">17</span>
   </section>
@@ -74,75 +74,102 @@
         </div>
         <div class="field search"><label for="q">Rechercher</label><input id="q" type="search" placeholder="Nom ou club" autocomplete="off"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M11 11 L15 15" stroke="currentColor" stroke-width="1.4"/></svg></div>
       </div>
-      <div class="roster players" id="catalogue">
+      <div id="catalogue">
+      <section class="cat-group" data-g="now" id="agence" aria-labelledby="g-now">
+        <header class="cat-head">
+          <span class="cat-n" aria-hidden="true">01</span>
+          <div><h2 id="g-now">À l'agence</h2><p>Les joueuses que LB Sport accompagne cette saison : suivi, image, réseau et préparation.</p></div>
+          <span class="cat-count"><b>7</b>joueuses à l'agence</span>
+        </header>
+        <div class="roster players">
         <article class="card" data-status="now" data-search="esther litho estac troyes">
-          <div class="ph"><span class="st now">À l'agence</span><span class="num">01</span><img src="img/esther.jpg" alt="Esther Litho, ESTAC Troyes" loading="lazy"></div>
+          <div class="ph"><span class="num">01</span><img src="img/esther.jpg" alt="Esther Litho, ESTAC Troyes" loading="lazy"></div>
           <div class="body"><h3>Esther<br>Litho</h3><div class="stat"><span>Club</span><b>ESTAC Troyes</b></div></div>
         </article>
         <article class="card" data-status="now" data-search="ginette mbele estac troyes">
-          <div class="ph"><span class="st now">À l'agence</span><span class="num">02</span><img src="img/ginette.jpg" alt="Ginette Mbele, ESTAC Troyes" loading="lazy"></div>
+          <div class="ph"><span class="num">02</span><img src="img/ginette.jpg" alt="Ginette Mbele, ESTAC Troyes" loading="lazy"></div>
           <div class="body"><h3>Ginette<br>Mbele</h3><div class="stat"><span>Club</span><b>ESTAC Troyes</b></div></div>
         </article>
         <article class="card" data-status="now" data-search="doreen norden stade rennais fc">
-          <div class="ph"><span class="st now">À l'agence</span><span class="num">03</span><img src="img/doreen-n.jpg" alt="Doreen Norden, Stade Rennais FC" loading="lazy"></div>
+          <div class="ph"><span class="num">03</span><img src="img/doreen-n.jpg" alt="Doreen Norden, Stade Rennais FC" loading="lazy"></div>
           <div class="body"><h3>Doreen<br>Norden</h3><div class="stat"><span>Club</span><b>Stade Rennais FC</b></div></div>
         </article>
         <article class="card" data-status="now" data-search="diore saïd aas sarcelles">
-          <div class="ph"><span class="st now">À l'agence</span><span class="num">04</span><img src="img/diore.jpg" alt="Diore Saïd, AAS Sarcelles" loading="lazy" style="object-position:40% 25%"></div>
+          <div class="ph"><span class="num">04</span><img src="img/diore.jpg" alt="Diore Saïd, AAS Sarcelles" loading="lazy" style="object-position:40% 25%"></div>
           <div class="body"><h3>Diore<br>Saïd</h3><div class="stat"><span>Club</span><b>AAS Sarcelles</b></div></div>
         </article>
         <article class="card" data-status="now" data-search="nogo meïté vga saint maur">
-          <div class="ph"><span class="st now">À l'agence</span><span class="num">05</span><img src="img/nogo.jpg" alt="Nogo Meïté, VGA Saint Maur" loading="lazy" style="object-position:50% 12%"></div>
+          <div class="ph"><span class="num">05</span><img src="img/nogo.jpg" alt="Nogo Meïté, VGA Saint Maur" loading="lazy" style="object-position:50% 12%"></div>
           <div class="body"><h3>Nogo<br>Meïté</h3><div class="stat"><span>Club</span><b>VGA Saint Maur</b></div></div>
         </article>
         <article class="card" data-status="now" data-search="anne moukoko vga saint maur">
-          <div class="ph"><span class="st now">À l'agence</span><span class="num">06</span><img src="img/anne.jpg" alt="Anne Moukoko, VGA Saint Maur" loading="lazy"></div>
+          <div class="ph"><span class="num">06</span><img src="img/anne.jpg" alt="Anne Moukoko, VGA Saint Maur" loading="lazy"></div>
           <div class="body"><h3>Anne<br>Moukoko</h3><div class="stat"><span>Club</span><b>VGA Saint Maur</b></div></div>
         </article>
         <article class="card" data-status="now" data-search="nasrine benrahma fc rouen">
-          <div class="ph"><span class="st now">À l'agence</span><span class="num">07</span><img src="img/nasrine.jpg" alt="Nasrine Benrahma, FC Rouen" loading="lazy" style="object-position:60% 25%"></div>
+          <div class="ph"><span class="num">07</span><img src="img/nasrine.jpg" alt="Nasrine Benrahma, FC Rouen" loading="lazy" style="object-position:60% 25%"></div>
           <div class="body"><h3>Nasrine<br>Benrahma</h3><div class="stat"><span>Club</span><b>FC Rouen</b></div></div>
         </article>
+        </div>
+      </section>
+      <section class="cat-group" data-g="young" id="jeunes" aria-labelledby="g-young">
+        <header class="cat-head">
+          <span class="cat-n" aria-hidden="true">02</span>
+          <div><h2 id="g-young">Nos jeunes</h2><p>Les jeunes talents que nous suivons et faisons grandir, sur le terrain comme en dehors.</p></div>
+          <span class="cat-count"><b>4</b>jeunes suivies</span>
+        </header>
+        <div class="roster players">
         <article class="card" data-status="young" data-search="léa lukenga estac troyes">
-          <div class="ph"><span class="st ">Jeune</span><span class="num">08</span><img src="img/lea.jpg" alt="Léa Lukenga, ESTAC Troyes" loading="lazy"></div>
+          <div class="ph"><span class="num">01</span><img src="img/lea.jpg" alt="Léa Lukenga, ESTAC Troyes" loading="lazy"></div>
           <div class="body"><h3>Léa<br>Lukenga</h3><div class="stat"><span>Club</span><b>ESTAC Troyes</b></div></div>
         </article>
         <article class="card" data-status="young" data-search="kevany lubela paris université club">
-          <div class="ph"><span class="st ">Jeune</span><span class="num">09</span><img src="img/kevany.jpg" alt="Kevany Lubela, Paris Université Club" loading="lazy"></div>
+          <div class="ph"><span class="num">02</span><img src="img/kevany.jpg" alt="Kevany Lubela, Paris Université Club" loading="lazy"></div>
           <div class="body"><h3>Kevany<br>Lubela</h3><div class="stat"><span>Club</span><b>Paris Université Club</b></div></div>
         </article>
         <article class="card" data-status="young" data-search="olivia bilie paris so cœur">
-          <div class="ph"><span class="st ">Jeune</span><span class="num">10</span><img src="img/olivia.jpg" alt="Olivia Bilie, Paris SO Cœur" loading="lazy" style="object-position:50% 15%"></div>
+          <div class="ph"><span class="num">03</span><img src="img/olivia.jpg" alt="Olivia Bilie, Paris SO Cœur" loading="lazy" style="object-position:50% 15%"></div>
           <div class="body"><h3>Olivia<br>Bilie</h3><div class="stat"><span>Club</span><b>Paris SO Cœur</b></div></div>
         </article>
         <article class="card" data-status="young" data-search="lauren us colomiers football">
-          <div class="ph"><span class="st ">Jeune</span><span class="num">11</span><img src="img/lauren.jpg" alt="Lauren, US Colomiers Football" loading="lazy" style="object-position:50% 18%"></div>
+          <div class="ph"><span class="num">04</span><img src="img/lauren.jpg" alt="Lauren, US Colomiers Football" loading="lazy" style="object-position:50% 18%"></div>
           <div class="body"><h3>Lauren</h3><div class="stat"><span>Club</span><b>US Colomiers Football</b></div></div>
         </article>
+        </div>
+      </section>
+      <section class="cat-group" data-g="past" id="anciennes" aria-labelledby="g-past">
+        <header class="cat-head">
+          <span class="cat-n" aria-hidden="true">03</span>
+          <div><h2 id="g-past">Passées par LB Sport</h2><p>Elles ont été accompagnées par l'agence. Nous leur souhaitons le meilleur pour la suite de leur parcours.</p></div>
+          <span class="cat-count"><b>6</b>anciennes joueuses</span>
+        </header>
+        <div class="roster players">
         <article class="card" data-status="past" data-search="chiara baylet montpellier hsc">
-          <div class="ph"><span class="st ">Passée par LB</span><span class="num">12</span><img src="img/chiara.jpg" alt="Chiara Baylet, Montpellier HSC" loading="lazy"></div>
+          <div class="ph"><span class="num">01</span><img src="img/chiara.jpg" alt="Chiara Baylet, Montpellier HSC" loading="lazy"></div>
           <div class="body"><h3>Chiara<br>Baylet</h3><div class="stat"><span>Club</span><b>Montpellier HSC</b></div></div>
         </article>
         <article class="card" data-status="past" data-search="mera fleury fc 91">
-          <div class="ph"><span class="st ">Passée par LB</span><span class="num">13</span><img src="img/mera.jpg" alt="Mera, Fleury FC 91" loading="lazy" style="object-position:72% 30%"></div>
+          <div class="ph"><span class="num">02</span><img src="img/mera.jpg" alt="Mera, Fleury FC 91" loading="lazy" style="object-position:72% 30%"></div>
           <div class="body"><h3>Mera</h3><div class="stat"><span>Club</span><b>Fleury FC 91</b></div></div>
         </article>
         <article class="card" data-status="past" data-search="gloria mabomba aj auxerre">
-          <div class="ph"><span class="st ">Passée par LB</span><span class="num">14</span><img src="img/gloria.jpg" alt="Gloria Mabomba, AJ Auxerre" loading="lazy" style="object-position:30% 20%"></div>
+          <div class="ph"><span class="num">03</span><img src="img/gloria.jpg" alt="Gloria Mabomba, AJ Auxerre" loading="lazy" style="object-position:30% 20%"></div>
           <div class="body"><h3>Gloria<br>Mabomba</h3><div class="stat"><span>Club</span><b>AJ Auxerre</b></div></div>
         </article>
         <article class="card" data-status="past" data-search="elodie soullard martos fútbol sala">
-          <div class="ph"><span class="st ">Passée par LB</span><span class="num">15</span><img src="img/elodie.jpg" alt="Elodie Soullard, Martos Fútbol Sala" loading="lazy"></div>
+          <div class="ph"><span class="num">04</span><img src="img/elodie.jpg" alt="Elodie Soullard, Martos Fútbol Sala" loading="lazy"></div>
           <div class="body"><h3>Elodie<br>Soullard</h3><div class="stat"><span>Club</span><b>Martos Fútbol Sala</b></div></div>
         </article>
         <article class="card" data-status="past" data-search="frédérique messomo football club yverdon sport">
-          <div class="ph"><span class="st ">Passée par LB</span><span class="num">16</span><img src="img/frederique.jpg" alt="Frédérique Messomo, Football Club Yverdon Sport" loading="lazy" style="object-position:50% 22%"></div>
+          <div class="ph"><span class="num">05</span><img src="img/frederique.jpg" alt="Frédérique Messomo, Football Club Yverdon Sport" loading="lazy" style="object-position:50% 22%"></div>
           <div class="body"><h3>Frédérique<br>Messomo</h3><div class="stat"><span>Club</span><b>Football Club Yverdon Sport</b></div></div>
         </article>
         <article class="card" data-status="past" data-search="kristal lema olympique de marseille">
-          <div class="ph"><span class="st ">Passée par LB</span><span class="num">17</span><img src="img/kristal.jpg" alt="Kristal Lema, Olympique de Marseille" loading="lazy"></div>
+          <div class="ph"><span class="num">06</span><img src="img/kristal.jpg" alt="Kristal Lema, Olympique de Marseille" loading="lazy"></div>
           <div class="body"><h3>Kristal<br>Lema</h3><div class="stat"><span>Club</span><b>Olympique de Marseille</b></div></div>
         </article>
+        </div>
+      </section>
       </div>
       <p class="no-result" id="none">Aucune joueuse ne correspond à ta recherche.</p>
       <div class="more"><a class="btn" href="contact.html?profil=joueuse">Rejoindre l'agence <svg><use href="#arrow"/></svg></a></div>
@@ -153,7 +180,7 @@
   <div class="wrap">
     <p class="foot-big" aria-hidden="true">LB Sport</p>
     <div class="foot-row">
-      <a class="brand" href="index.html"><svg class="crest"><use href="#crest"/></svg><b>LB SPORT</b></a>
+      <a class="brand" href="index.html"><img class="crest" src="img/logo-mark.png" alt=""><b>LB SPORT</b></a>
       <nav aria-label="Pied de page">
         <a href="index.html#agence">L'agence</a>
         <a href="index.html#expertise">Pack LB</a>

@@ -443,3 +443,35 @@ footer{border-top:1px solid var(--hair);padding-block:72px 40px;overflow:hidden}
   .profiles label{min-height:96px}
 }
 #realisations{overflow-x:clip}
+img.crest{object-fit:contain}
+.brand .crest{width:46px;height:54px}
+.squad-empty .crest{width:72px;height:85px}
+.empty-state .crest{width:84px;height:99px}
+footer .brand .crest{width:52px;height:61px}
+.cat-group{padding-top:72px}
+.cat-group:first-child{padding-top:8px}
+.cat-group+.cat-group{margin-top:72px;border-top:1px solid var(--hair)}
+.cat-head{display:grid;grid-template-columns:auto 1fr auto;gap:32px;align-items:end;margin-bottom:40px}
+.cat-n{font-family:var(--display);font-weight:900;font-size:clamp(84px,10vw,150px);line-height:.78;color:transparent;-webkit-text-stroke:1px var(--gold)}
+.cat-head h2{margin:0;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(44px,5.4vw,80px);line-height:.88}
+.cat-head p{margin:14px 0 0;color:#C9C5B8;font-weight:300;max-width:34em}
+.cat-count{display:flex;flex-direction:column;align-items:flex-end;gap:6px;font-family:var(--tech);font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);text-align:right}
+.cat-count b{font-family:var(--display);font-weight:800;font-size:44px;letter-spacing:0;line-height:1;color:var(--bone)}
+.cat-group[data-g="now"] .cat-n{color:var(--gold);-webkit-text-stroke:0}
+.cat-group[data-g="now"] .cat-head h2{color:var(--gold)}
+.cat-group[data-g="now"] .card{box-shadow:inset 0 0 0 1px var(--gold)}
+.cat-group[data-g="young"] .card .body{border-top-style:dashed}
+.cat-group[data-g="past"] .card .ph img{filter:grayscale(1) contrast(1.05)}
+.cat-group[data-g="past"] .card:hover .ph img{filter:none}
+.cat-group[data-g="past"] .card .num{-webkit-text-stroke-color:rgba(241,238,228,.45)}
+@media (max-width:1000px){
+  .brand .crest{width:40px;height:47px}
+  .cat-head{grid-template-columns:auto 1fr;gap:20px}
+  .cat-count{grid-column:1/-1;flex-direction:row;align-items:baseline;gap:10px}
+}
+@media (max-width:640px){
+  .cat-group{padding-top:48px}
+  .cat-group+.cat-group{margin-top:48px}
+  .cat-head{grid-template-columns:1fr;gap:14px;margin-bottom:28px}
+  .cat-n{font-size:72px}
+}
