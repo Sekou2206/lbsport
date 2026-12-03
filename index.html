@@ -187,13 +187,6 @@ section{position:relative}
 .card.join h3{font-size:clamp(40px,4vw,58px);line-height:.92}
 .card.join p{color:var(--mute);margin:16px 0 28px;max-width:20em}
 
-.voice{background:var(--coal)}
-.voice-grid{display:grid;grid-template-columns:auto 1fr;gap:64px;align-items:start}
-.voice .mark{font-family:var(--display);font-weight:900;font-size:220px;line-height:.7;color:var(--gold)}
-.voice blockquote{margin:0;font-size:clamp(24px,2.6vw,36px);line-height:1.3;font-weight:300;max-width:26em;text-wrap:pretty}
-.who{display:flex;align-items:center;gap:18px;margin-top:40px}
-.who img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:1px solid var(--gold)}
-.who b{display:block;font-family:var(--display);font-size:24px;text-transform:uppercase;font-weight:800;letter-spacing:.04em}
 
 
 .team{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
@@ -209,7 +202,7 @@ section{position:relative}
 
 .group-head{display:flex;align-items:center;gap:18px;margin-bottom:28px}
 .group-head i{flex:1;height:1px;background:var(--hair)}
-.staff{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+.staff{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .person{background:var(--coal);border:1px solid var(--hair);display:flex;flex-direction:column;min-width:0}
 .person .ph{position:relative;aspect-ratio:4/5;overflow:hidden}
 .person .ph img{width:100%;height:100%;object-fit:cover;object-position:40% 20%;filter:grayscale(.4) contrast(1.05);transition:filter .6s,transform 1s cubic-bezier(.16,.8,.2,1)}
@@ -291,7 +284,7 @@ footer{border-top:1px solid var(--hair);padding-block:72px 40px;overflow:hidden}
   .roster{grid-template-columns:1fr 1fr}
   .team{grid-template-columns:1fr}
   .players{grid-template-columns:1fr 1fr}
-  .staff{grid-template-columns:repeat(3,1fr)}
+  .staff{grid-template-columns:repeat(2,1fr)}
   .partners{grid-template-columns:1fr 1fr}
   .affiches{columns:3}
   .manifest,.founder-grid,.exp-grid,.work-grid,.sel-grid{gap:56px}
@@ -329,8 +322,6 @@ footer{border-top:1px solid var(--hair);padding-block:72px 40px;overflow:hidden}
   .member{grid-template-columns:130px 1fr}
   .member img{min-height:200px}
   .member h3{font-size:28px}
-  .voice-grid{grid-template-columns:1fr;gap:8px}
-  .voice .mark{font-size:140px}
   .poster .meta{display:none}
   .sec-head{margin-bottom:44px}
 }
@@ -433,12 +424,12 @@ footer{border-top:1px solid var(--hair);padding-block:72px 40px;overflow:hidden}
       </div>
       <div class="story">
         <p class="tag">Naissance</p>
-        <p class="quote">Il me fallait une plateforme solide pour mettre en œuvre ma passion : <span class="gold">optimiser l'évolution des jeunes joueurs.</span></p>
+        <p class="quote">Il me fallait une plateforme solide pour mettre en œuvre ma passion : <span class="gold">optimiser l'évolution des jeunes joueuses.</span></p>
         <ol class="timeline">
           <li><span class="tag">ESDM Montreuil · 10 ans</span><p>Le football commence au club du quartier. Très vite, il devient plus qu'un loisir : un objectif, une ambition, un projet de vie.</p></li>
           <li><span class="tag">Paris FC puis LOSC Lille</span><p>Après le Paris FC, l'entrée au centre de formation du LOSC marque un tournant. Suivent plusieurs clubs, la rigueur du haut niveau, la concurrence et les réalités du football.</p></li>
           <li><span class="tag">L'autre réalité</span><p>Des moments de doute, des choix complexes, et aucune structure pour conseiller ni orienter. Dans le football, avancer seul rend tout plus difficile.</p></li>
-          <li><span class="tag">LB Sport</span><p>À l'arrêt de sa carrière, Randy crée LB Sport pour offrir aux jeunes joueurs et à leurs familles le soutien, les conseils et la vision stratégique qu'il aurait aimé avoir à ses débuts.</p></li>
+          <li><span class="tag">LB Sport</span><p>À l'arrêt de sa carrière, Randy crée LB Sport pour offrir aux jeunes joueuses et à leurs familles le soutien, les conseils et la vision stratégique qu'il aurait aimé avoir à ses débuts.</p></li>
         </ol>
         <p class="closing">Parce que le talent seul ne suffit pas. <span class="gold">Il faut aussi être bien entouré.</span></p>
       </div>
@@ -531,39 +522,82 @@ footer{border-top:1px solid var(--hair);padding-block:72px 40px;overflow:hidden}
     </div>
   </section>
 
-  <section class="sec voice">
-    <div class="wrap voice-grid">
-      <div class="mark" aria-hidden="true">“</div>
-      <div>
-        <p class="tag" style="margin-bottom:28px">Leurs témoignages</p>
-        <blockquote>Contente de l'accompagnement. On est bien suivies sur nos matchs, que Randy soit sur place ou non : un retour est toujours fait dans les détails. De quoi alimenter nos réseaux avec des affiches de qualité, et un accès au kiné si nécessaire.</blockquote>
-        <div class="who"><img src="img/maeva.jpg" alt="Maeva" loading="lazy"><div><b>Maeva</b><span class="tag dim">Joueuse accompagnée</span></div></div>
-      </div>
-    </div>
-  </section>
 
   <section class="sec" id="joueuses">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="tag">Elles sont passées par LB Sport</p><h2 class="h-l">Nos <span class="gold">joueuses</span></h2></div>
-        <p class="p" style="max-width:24em">Un clin d'œil aux joueuses que nous avons accompagnées. Nous leur souhaitons beaucoup de réussite pour la suite de leur parcours.</p>
+        <div><p class="tag">Nos athlètes</p><h2 class="h-l">Nos <span class="gold">joueuses</span></h2></div>
+        <p class="p" style="max-width:24em">Un clin d'œil aux joueuses que nous avons accompagnées, et les jeunes que nous suivons aujourd'hui. Nous leur souhaitons beaucoup de réussite pour la suite de leur parcours.</p>
       </div>
+      <div class="group-head"><span class="tag">Elles sont passées par LB Sport</span><i></i><span class="tag dim">13</span></div>
       <div class="roster players">
         <article class="card">
-          <div class="ph"><span class="num">01</span><img src="img/chiara.jpg" alt="Chiara Baylet sous le maillot de Montpellier" loading="lazy"></div>
+          <div class="ph"><span class="num">01</span><img src="img/chiara.jpg" alt="Chiara Baylet, Montpellier HSC" loading="lazy"></div>
           <div class="body"><h3>Chiara<br>Baylet</h3><div class="stat"><span>Club</span><b>Montpellier HSC</b></div></div>
         </article>
         <article class="card">
-          <div class="ph"><span class="num">02</span><img src="img/mera.jpg" alt="Mera ballon au pied en match" loading="lazy" style="object-position:72% 30%"></div>
+          <div class="ph"><span class="num">02</span><img src="img/mera.jpg" alt="Mera, Fleury FC 91" loading="lazy" style="object-position:72% 30%"></div>
           <div class="body"><h3>Mera</h3><div class="stat"><span>Club</span><b>Fleury FC 91</b></div></div>
         </article>
         <article class="card">
-          <div class="ph"><span class="num">03</span><img src="img/gloria.jpg" alt="Gloria sous le maillot de l'AJ Auxerre" loading="lazy" style="object-position:30% 20%"></div>
-          <div class="body"><h3>Gloria</h3><div class="stat"><span>Club</span><b>AJ Auxerre</b></div></div>
+          <div class="ph"><span class="num">03</span><img src="img/gloria.jpg" alt="Gloria Mabomba, AJ Auxerre" loading="lazy" style="object-position:30% 20%"></div>
+          <div class="body"><h3>Gloria<br>Mabomba</h3><div class="stat"><span>Club</span><b>AJ Auxerre</b></div></div>
         </article>
         <article class="card">
-          <div class="ph"><span class="num">04</span><img src="img/elodie.jpg" alt="Elodie Soullard sous le maillot de l'équipe de France" loading="lazy"></div>
+          <div class="ph"><span class="num">04</span><img src="img/elodie.jpg" alt="Elodie Soullard, Martos Fútbol Sala" loading="lazy"></div>
           <div class="body"><h3>Elodie<br>Soullard</h3><div class="stat"><span>Club</span><b>Martos Fútbol Sala</b></div></div>
+        </article>
+        <article class="card">
+          <div class="ph"><span class="num">05</span><img src="img/frederique.jpg" alt="Frédérique Messomo, Yverdon FC" loading="lazy" style="object-position:50% 22%"></div>
+          <div class="body"><h3>Frédérique<br>Messomo</h3><div class="stat"><span>Club</span><b>Yverdon FC</b></div></div>
+        </article>
+        <article class="card">
+          <div class="ph"><span class="num">06</span><img src="img/kristal.jpg" alt="Kristal Lema, Olympique de Marseille" loading="lazy"></div>
+          <div class="body"><h3>Kristal<br>Lema</h3><div class="stat"><span>Club</span><b>Olympique de Marseille</b></div></div>
+        </article>
+        <article class="card">
+          <div class="ph"><span class="num">07</span><img src="img/esther.jpg" alt="Esther Litho, ESTAC Troyes" loading="lazy"></div>
+          <div class="body"><h3>Esther<br>Litho</h3><div class="stat"><span>Club</span><b>ESTAC Troyes</b></div></div>
+        </article>
+        <article class="card">
+          <div class="ph"><span class="num">08</span><img src="img/ginette.jpg" alt="Ginette Mbele, ESTAC Troyes" loading="lazy"></div>
+          <div class="body"><h3>Ginette<br>Mbele</h3><div class="stat"><span>Club</span><b>ESTAC Troyes</b></div></div>
+        </article>
+        <article class="card">
+          <div class="ph"><span class="num">09</span><img src="img/doreen-n.jpg" alt="Doreen Norden, Stade Rennais FC" loading="lazy"></div>
+          <div class="body"><h3>Doreen<br>Norden</h3><div class="stat"><span>Club</span><b>Stade Rennais FC</b></div></div>
+        </article>
+        <article class="card">
+          <div class="ph"><span class="num">10</span><img src="img/diore.jpg" alt="Diore Saïd, AAS Sarcelles" loading="lazy" style="object-position:40% 25%"></div>
+          <div class="body"><h3>Diore<br>Saïd</h3><div class="stat"><span>Club</span><b>AAS Sarcelles</b></div></div>
+        </article>
+        <article class="card">
+          <div class="ph"><span class="num">11</span><img src="img/nogo.jpg" alt="Nogo Meïté, VGA Saint Maur" loading="lazy" style="object-position:50% 12%"></div>
+          <div class="body"><h3>Nogo<br>Meïté</h3><div class="stat"><span>Club</span><b>VGA Saint Maur</b></div></div>
+        </article>
+        <article class="card">
+          <div class="ph"><span class="num">12</span><img src="img/anne.jpg" alt="Anne Moukoko, VGA Saint Maur" loading="lazy"></div>
+          <div class="body"><h3>Anne<br>Moukoko</h3><div class="stat"><span>Club</span><b>VGA Saint Maur</b></div></div>
+        </article>
+        <article class="card">
+          <div class="ph"><span class="num">13</span><img src="img/nasrine.jpg" alt="Nasrine Benrahma, FC Rouen" loading="lazy" style="object-position:60% 25%"></div>
+          <div class="body"><h3>Nasrine<br>Benrahma</h3><div class="stat"><span>Club</span><b>FC Rouen</b></div></div>
+        </article>
+      </div>
+
+      <div class="group-head" style="margin-top:72px"><span class="tag">Nos jeunes joueuses</span><i></i><span class="tag dim">03</span></div>
+      <div class="roster players">
+        <article class="card">
+          <div class="ph"><span class="num">01</span><img src="img/lea.jpg" alt="Léa Lukenga, ESTAC Troyes" loading="lazy"></div>
+          <div class="body"><h3>Léa<br>Lukenga</h3><div class="stat"><span>Club</span><b>ESTAC Troyes</b></div></div>
+        </article>
+        <article class="card">
+          <div class="ph"><span class="num">02</span><img src="img/kevany.jpg" alt="Kevany Lubela, Paris Université Club" loading="lazy"></div>
+          <div class="body"><h3>Kevany<br>Lubela</h3><div class="stat"><span>Club</span><b>Paris Université Club</b></div></div>
+        </article>
+        <article class="card">
+          <div class="ph"><span class="num">03</span><img src="img/olivia.jpg" alt="Olivia Bilie, Paris SO Cœur" loading="lazy" style="object-position:50% 15%"></div>
+          <div class="body"><h3>Olivia<br>Bilie</h3><div class="stat"><span>Club</span><b>Paris SO Cœur</b></div></div>
         </article>
       </div>
     </div>
@@ -573,23 +607,19 @@ footer{border-top:1px solid var(--hair);padding-block:72px 40px;overflow:hidden}
     <div class="wrap">
       <div class="sec-head"><div><p class="tag">La team</p><h2 class="h-l">Bien entourée</h2></div></div>
 
-      <div class="group-head"><span class="tag">Team LB Sport</span><i></i><span class="tag dim">05</span></div>
+      <div class="group-head"><span class="tag">Team LB Sport</span><i></i><span class="tag dim">04</span></div>
       <div class="staff">
         <article class="person">
           <div class="ph"><img src="img/fondateur.jpg" alt="Randy Kiangekaka" loading="lazy"></div>
-          <div class="body"><span class="tag">Fondateur</span><h3>Randy<br>Kiangekaka</h3></div>
+          <div class="body"><span class="tag">Président et conseiller</span><h3>Randy<br>Kiangekaka</h3></div>
         </article>
         <article class="person">
-          <div class="ph empty" aria-hidden="true"><b>IB</b></div>
-          <div class="body"><span class="tag">Team LB Sport</span><h3>Ibrahim</h3></div>
+          <div class="ph empty" aria-hidden="true"><b>IS</b></div>
+          <div class="body"><span class="tag">Chef de projet</span><h3>Ibrahim<br>Soumahoro</h3></div>
         </article>
         <article class="person">
-          <div class="ph empty" aria-hidden="true"><b>GI</b></div>
-          <div class="body"><span class="tag">Team LB Sport</span><h3>Ginette</h3></div>
-        </article>
-        <article class="person">
-          <div class="ph empty" aria-hidden="true"><b>AU</b></div>
-          <div class="body"><span class="tag">Team LB Sport</span><h3>Aurélie</h3></div>
+          <div class="ph"><img src="img/aurelie.jpg" alt="Aurélie Lubela" loading="lazy" style="object-position:50% 18%"></div>
+          <div class="body"><span class="tag">Responsable jeunes</span><h3>Aurélie<br>Lubela</h3></div>
         </article>
         <article class="person">
           <div class="ph"><img src="img/mbeko.jpg" alt="Mbeko Tabula, avocat de LB Sport" loading="lazy" style="object-position:50% 20%"></div>
@@ -599,12 +629,12 @@ footer{border-top:1px solid var(--hair);padding-block:72px 40px;overflow:hidden}
 
       <div class="group-head" style="margin-top:72px"><span class="tag">Team prestataire</span><i></i><span class="tag dim">06</span></div>
       <div class="partners">
-        <article class="partner"><img src="img/mahe.jpg" alt="Mahé Lebreton" loading="lazy"><div><h3>Mahé Lebreton</h3><p>Photographe basé dans le Sud</p></div></article>
-        <article class="partner"><span class="ini" aria-hidden="true">LA</span><div><h3>Lassana</h3><p>Coach mental</p></div></article>
-        <article class="partner"><span class="ini" aria-hidden="true">CH</span><div><h3>Chaïma</h3><p>Kiné</p></div></article>
+        <article class="partner"><img src="img/lassana.jpg" alt="Lassana Sow" loading="lazy"><div><h3>Lassana Sow</h3><p>Coach mental</p></div></article>
+        <article class="partner"><span class="ini" aria-hidden="true">CG</span><div><h3>Chaïma Guemour</h3><p>Kiné</p></div></article>
+        <article class="partner"><span class="ini" aria-hidden="true">ND</span><div><h3>Nicolas Delplace</h3><p>Préparateur physique</p></div></article>
         <article class="partner"><span class="ini" aria-hidden="true">LA</span><div><h3>Laura</h3><p>Diététicienne</p></div></article>
-        <article class="partner"><span class="ini" aria-hidden="true">NI</span><div><h3>Nicolas</h3><p>Préparateur physique</p></div></article>
-        <article class="partner"><span class="ini" aria-hidden="true">JI</span><div><h3>Jimmy</h3><p>Coach gardien</p></div></article>
+        <article class="partner"><span class="ini" aria-hidden="true">JN</span><div><h3>Jimmy Norden</h3><p>Coach gardien</p></div></article>
+        <article class="partner"><img src="img/mahe.jpg" alt="Mahé Lebreton" loading="lazy"><div><h3>Mahé Lebreton</h3><p>Photographe basé dans le Sud</p></div></article>
       </div>
     </div>
   </section>
