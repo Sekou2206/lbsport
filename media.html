@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Médias · LB Sport</title>
+<link rel="icon" href="img/logo-mini.jpg">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Interviews, vidéos et articles de presse autour des joueuses de LB Sport.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=Hanken+Grotesk:wght@300;400;500;600&family=Michroma&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="crest" viewBox="0 0 38 44">
+      <path d="M19 1 L36 6 V22 C36 33 28 40 19 43 C10 40 2 33 2 22 V6 Z" fill="none" stroke="#EFCF5E" stroke-width="1.4"/>
+      <path d="M19 6 L31 9.5 V22 C31 30 25.5 35 19 37.6 C12.5 35 7 30 7 22 V9.5 Z" fill="#EFCF5E"/>
+      <text x="19" y="27" text-anchor="middle" font-family="Big Shoulders Display, Arial Narrow, sans-serif" font-weight="900" font-size="13" fill="#09090A" letter-spacing=".5">LBS</text>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 14 14"><path d="M1 13 L13 1 M4 1 H13 V10" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+    <symbol id="tick" viewBox="0 0 14 14"><path d="M1 7.5 L5 11.5 L13 2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="ball" viewBox="0 0 26 26"><circle cx="13" cy="13" r="12" fill="none" stroke="#EFCF5E" stroke-width="1.2"/><path d="M13 7 L18.5 11 L16.4 17.5 H9.6 L7.5 11 Z" fill="#EFCF5E"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="LB Sport, accueil">
+      <svg class="crest"><use href="#crest"/></svg>
+      <b>LB SPORT</b>
+    </a>
+    <nav class="links" aria-label="Navigation principale">
+      <a href="index.html#agence">L'agence</a>
+      <a href="index.html#fondateur">Fondateur</a>
+      <a href="index.html#expertise">Expertise</a>
+      <a href="joueuses.html">Joueuses</a>
+      <a href="affiches.html">Affiches</a>
+      <a href="media.html" aria-current="page">Médias</a>
+      <a href="index.html#team">La team</a>
+    </nav>
+    <a class="btn" href="contact.html">Nous rejoindre</a>
+    <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </div>
+</header>
+<nav class="menu" id="menu" aria-label="Menu">
+  <a href="index.html#agence">L'agence</a>
+  <a href="index.html#fondateur">Fondateur</a>
+  <a href="index.html#expertise">Expertise</a>
+  <a href="joueuses.html">Joueuses</a>
+  <a href="affiches.html">Affiches</a>
+  <a href="media.html" aria-current="page">Médias</a>
+  <a href="index.html#team">La team</a>
+  <a class="btn" href="contact.html">Nous rejoindre <svg><use href="#arrow"/></svg></a>
+</nav>
+
+<main id="top">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="tag">Médias</p>
+      <h1 class="h-l">Interviews <span class="outline">et</span> <span class="gold">reportages</span></h1>
+      <p class="p" style="max-width:30em">Les prises de parole de nos joueuses, les coulisses des matchs et les sujets presse autour de LB Sport.</p>
+    </div>
+  </section>
+  <section class="sec" style="padding-top:64px">
+    <div class="wrap">
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filtrer les médias">
+          <button type="button" data-m="all" aria-pressed="true">Tout <span id="c-all">0</span></button>
+          <button type="button" data-m="interview" aria-pressed="false">Interviews <span id="c-interview">0</span></button>
+          <button type="button" data-m="video" aria-pressed="false">Vidéos <span id="c-video">0</span></button>
+          <button type="button" data-m="presse" aria-pressed="false">Presse <span id="c-presse">0</span></button>
+        </div>
+      </div>
+      <div class="media-grid" id="medias"></div>
+      <div class="empty-state" id="media-empty" hidden>
+        <svg class="crest"><use href="#crest"/></svg>
+        <div><b>Les premières interviews arrivent</b><p>Nos joueuses prennent bientôt la parole. Tu es journaliste et tu veux interviewer une joueuse de l'agence ?</p></div>
+        <a class="btn" href="contact.html?profil=media">Demande média <svg><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="foot-big" aria-hidden="true">LB Sport</p>
+    <div class="foot-row">
+      <a class="brand" href="index.html"><svg class="crest"><use href="#crest"/></svg><b>LB SPORT</b></a>
+      <nav aria-label="Pied de page">
+        <a href="index.html#agence">L'agence</a>
+        <a href="index.html#expertise">Pack LB</a>
+        <a href="joueuses.html">Joueuses</a>
+        <a href="affiches.html">Affiches</a>
+        <a href="media.html">Médias</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+      <small>© 2026 LB Sport · lbsports.fr</small>
+    </div>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+<script src="js/medias.js"></script>

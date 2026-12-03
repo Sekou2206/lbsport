@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nous rejoindre · LB Sport</title>
+<link rel="icon" href="img/logo-mini.jpg">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Inscription joueuse, partenariat entreprise, recrutement ou demande média : contacte LB Sport.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=Hanken+Grotesk:wght@300;400;500;600&family=Michroma&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="crest" viewBox="0 0 38 44">
+      <path d="M19 1 L36 6 V22 C36 33 28 40 19 43 C10 40 2 33 2 22 V6 Z" fill="none" stroke="#EFCF5E" stroke-width="1.4"/>
+      <path d="M19 6 L31 9.5 V22 C31 30 25.5 35 19 37.6 C12.5 35 7 30 7 22 V9.5 Z" fill="#EFCF5E"/>
+      <text x="19" y="27" text-anchor="middle" font-family="Big Shoulders Display, Arial Narrow, sans-serif" font-weight="900" font-size="13" fill="#09090A" letter-spacing=".5">LBS</text>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 14 14"><path d="M1 13 L13 1 M4 1 H13 V10" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+    <symbol id="tick" viewBox="0 0 14 14"><path d="M1 7.5 L5 11.5 L13 2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="ball" viewBox="0 0 26 26"><circle cx="13" cy="13" r="12" fill="none" stroke="#EFCF5E" stroke-width="1.2"/><path d="M13 7 L18.5 11 L16.4 17.5 H9.6 L7.5 11 Z" fill="#EFCF5E"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="LB Sport, accueil">
+      <svg class="crest"><use href="#crest"/></svg>
+      <b>LB SPORT</b>
+    </a>
+    <nav class="links" aria-label="Navigation principale">
+      <a href="index.html#agence">L'agence</a>
+      <a href="index.html#fondateur">Fondateur</a>
+      <a href="index.html#expertise">Expertise</a>
+      <a href="joueuses.html">Joueuses</a>
+      <a href="affiches.html">Affiches</a>
+      <a href="media.html">Médias</a>
+      <a href="index.html#team">La team</a>
+    </nav>
+    <a class="btn" href="contact.html">Nous rejoindre</a>
+    <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </div>
+</header>
+<nav class="menu" id="menu" aria-label="Menu">
+  <a href="index.html#agence">L'agence</a>
+  <a href="index.html#fondateur">Fondateur</a>
+  <a href="index.html#expertise">Expertise</a>
+  <a href="joueuses.html">Joueuses</a>
+  <a href="affiches.html">Affiches</a>
+  <a href="media.html">Médias</a>
+  <a href="index.html#team">La team</a>
+  <a class="btn" href="contact.html">Nous rejoindre <svg><use href="#arrow"/></svg></a>
+</nav>
+
+<main id="top">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="tag">Nous rejoindre</p>
+      <h1 class="h-l">À toi <span class="gold">de jouer</span></h1>
+      <p class="p" style="max-width:32em">Un seul formulaire pour toutes les demandes. Choisis ton profil, les questions s'adaptent, et l'équipe LB Sport reçoit directement tout ce qu'il faut pour te répondre.</p>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:64px">
+    <div class="wrap contact-grid">
+      <aside class="contact-side">
+        <p class="tag">Comment ça marche</p>
+        <ol>
+          <li>Tu choisis ton profil : joueuse, parent, entreprise, club ou média.</li>
+          <li>Tu remplis les questions qui te concernent. Les champs marqués d'une étoile sont obligatoires.</li>
+          <li>L'équipe LB Sport étudie ta demande et revient vers toi sous 48 heures.</li>
+        </ol>
+        <p class="p" style="font-size:15px">Une question avant de remplir ? Écris nous sur Instagram, on te répond.</p>
+      </aside>
+
+      <form class="cform" id="cform" novalidate>
+        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <fieldset class="fs">
+          <legend><span>01</span><b>Tu es</b></legend>
+          <div class="profiles" role="radiogroup" aria-label="Ton profil">
+            <input type="radio" name="Profil" id="p-joueuse" value="Joueuse" data-p="joueuse" checked><label for="p-joueuse"><em>A</em><b>Joueuse</b></label>
+            <input type="radio" name="Profil" id="p-parent" value="Parent d'une joueuse" data-p="parent"><label for="p-parent"><em>B</em><b>Parent</b></label>
+            <input type="radio" name="Profil" id="p-entreprise" value="Entreprise ou marque" data-p="entreprise"><label for="p-entreprise"><em>C</em><b>Entreprise</b></label>
+            <input type="radio" name="Profil" id="p-club" value="Club ou recruteur" data-p="club"><label for="p-club"><em>D</em><b>Club</b></label>
+            <input type="radio" name="Profil" id="p-media" value="Média ou presse" data-p="media"><label for="p-media"><em>E</em><b>Média</b></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="fs">
+          <legend><span>02</span><b>Tes coordonnées</b></legend>
+          <div class="field"><label for="c-prenom">Prénom <span class="req">*</span></label><input id="c-prenom" name="Prénom" autocomplete="given-name" required></div>
+          <div class="field"><label for="c-nom">Nom <span class="req">*</span></label><input id="c-nom" name="Nom" autocomplete="family-name" required></div>
+          <div class="field"><label for="c-mail">Email <span class="req">*</span></label><input id="c-mail" type="email" name="email" autocomplete="email" required></div>
+          <div class="field"><label for="c-tel">Téléphone <span class="req">*</span></label><input id="c-tel" type="tel" name="Téléphone" autocomplete="tel" required></div>
+          <div class="field"><label for="c-ville">Ville <span class="req">*</span></label><input id="c-ville" name="Ville" autocomplete="address-level2" required></div>
+          <div class="field"><label for="c-pays">Pays</label><input id="c-pays" name="Pays" autocomplete="country-name" value="France"></div>
+        </fieldset>
+
+        <fieldset class="fs" data-for="joueuse parent">
+          <legend><span>03</span><b data-joueuse="Ton profil sportif" data-parent="La joueuse">Ton profil sportif</b></legend>
+          <div class="field" data-only="parent"><label for="j-prenom">Prénom de la joueuse <span class="req">*</span></label><input id="j-prenom" name="Prénom de la joueuse" required></div>
+          <div class="field" data-only="parent"><label for="j-nom">Nom de la joueuse <span class="req">*</span></label><input id="j-nom" name="Nom de la joueuse" required></div>
+          <div class="field"><label for="j-naiss">Date de naissance <span class="req">*</span></label><input id="j-naiss" type="date" name="Date de naissance" required></div>
+          <div class="field"><label for="j-nat">Nationalité <span class="opt">une ou plusieurs</span></label><input id="j-nat" name="Nationalité"></div>
+          <div class="field"><label for="j-poste">Poste principal <span class="req">*</span></label>
+            <select id="j-poste" name="Poste principal" required>
+              <option value="">Choisir</option>
+              <option>Gardienne</option><option>Défenseuse centrale</option><option>Latérale</option><option>Milieu défensive</option><option>Milieu relayeuse</option><option>Milieu offensive</option><option>Ailière</option><option>Attaquante</option>
+            </select>
+          </div>
+          <div class="field"><label for="j-poste2">Poste secondaire</label>
+            <select id="j-poste2" name="Poste secondaire">
+              <option value="">Aucun</option>
+              <option>Gardienne</option><option>Défenseuse centrale</option><option>Latérale</option><option>Milieu défensive</option><option>Milieu relayeuse</option><option>Milieu offensive</option><option>Ailière</option><option>Attaquante</option>
+            </select>
+          </div>
+          <div class="field"><label for="j-pied">Pied fort</label>
+            <select id="j-pied" name="Pied fort"><option value="">Choisir</option><option>Droit</option><option>Gauche</option><option>Les deux</option></select>
+          </div>
+          <div class="field"><label for="j-taille">Taille <span class="opt">en cm</span></label><input id="j-taille" type="number" inputmode="numeric" min="120" max="210" name="Taille (cm)"></div>
+          <div class="field"><label for="j-club">Club actuel <span class="req">*</span></label><input id="j-club" name="Club actuel" placeholder="Sans club si tu n'en as pas" required></div>
+          <div class="field"><label for="j-cat">Catégorie <span class="req">*</span></label>
+            <select id="j-cat" name="Catégorie" required><option value="">Choisir</option><option>U11</option><option>U13</option><option>U15</option><option>U17</option><option>U19</option><option>Seniors</option></select>
+          </div>
+          <div class="field"><label for="j-niv">Niveau de jeu <span class="req">*</span></label>
+            <select id="j-niv" name="Niveau" required>
+              <option value="">Choisir</option>
+              <option>Arkema Première Ligue</option><option>Seconde Ligue</option><option>D3 Féminine</option><option>Régional 1</option><option>Régional 2</option><option>Régional 3</option><option>District</option><option>Futsal</option><option>Championnat jeunes national</option><option>Championnat jeunes régional</option><option>Étranger</option><option>Sans club</option>
+            </select>
+          </div>
+          <div class="field"><label for="j-sel">Sélections <span class="opt">nationale, régionale</span></label><input id="j-sel" name="Sélections" placeholder="Ex. sélection régionale U15"></div>
+          <div class="field"><label for="j-video">Lien vidéo de tes actions</label><input id="j-video" type="url" name="Lien vidéo" placeholder="YouTube, Drive, Instagram"></div>
+          <div class="field"><label for="j-insta">Instagram</label><input id="j-insta" name="Instagram" placeholder="@ton.compte"></div>
+          <div class="field full"><label>Ce que tu attends de LB Sport <span class="req">*</span></label>
+            <div class="checks" data-group="Besoins" data-required>
+              <input type="checkbox" id="b1" value="Suivi et conseil"><label for="b1">Suivi et conseil</label>
+              <input type="checkbox" id="b2" value="Trouver un club"><label for="b2">Trouver un club</label>
+              <input type="checkbox" id="b3" value="Négociation de contrat"><label for="b3">Négociation de contrat</label>
+              <input type="checkbox" id="b4" value="Kiné"><label for="b4">Kiné</label>
+              <input type="checkbox" id="b5" value="Coach mental"><label for="b5">Coach mental</label>
+              <input type="checkbox" id="b6" value="Préparation physique"><label for="b6">Préparation physique</label>
+              <input type="checkbox" id="b7" value="Diététique"><label for="b7">Diététique</label>
+              <input type="checkbox" id="b8" value="Entraînement gardienne"><label for="b8">Entraînement gardienne</label>
+              <input type="checkbox" id="b9" value="Shooting photo"><label for="b9">Shooting photo</label>
+              <input type="checkbox" id="b10" value="Affiches matchday"><label for="b10">Affiches matchday</label>
+              <input type="checkbox" id="b11" value="CV professionnel"><label for="b11">CV professionnel</label>
+              <input type="checkbox" id="b12" value="Pack LB complet"><label for="b12">Pack LB complet</label>
+            </div>
+          </div>
+          <div class="field full"><label for="j-obj">Ton objectif cette saison</label><textarea id="j-obj" name="Objectif" placeholder="Ex. monter en D3, intégrer un centre de formation, revenir de blessure"></textarea></div>
+          <div class="field"><label for="j-dispo">Quand t'appeler ?</label>
+            <select id="j-dispo" name="Disponibilité appel"><option value="">Peu importe</option><option>En semaine la journée</option><option>En semaine le soir</option><option>Le week end</option></select>
+          </div>
+        </fieldset>
+
+        <fieldset class="fs" data-for="parent minor">
+          <legend><span>04</span><b>Parent ou tuteur</b></legend>
+          <p class="note" data-only="minor">La joueuse est mineure : un parent ou tuteur doit valider la demande.</p>
+          <div class="field" data-only="minor"><label for="t-nom">Nom du parent ou tuteur <span class="req">*</span></label><input id="t-nom" name="Parent nom" required></div>
+          <div class="field" data-only="minor"><label for="t-tel">Téléphone du parent <span class="req">*</span></label><input id="t-tel" type="tel" name="Parent téléphone" required></div>
+          <div class="field"><label for="t-lien">Lien avec la joueuse <span class="req">*</span></label>
+            <select id="t-lien" name="Lien avec la joueuse" required><option value="">Choisir</option><option>Mère</option><option>Père</option><option>Tuteur ou tutrice</option><option>Autre</option></select>
+          </div>
+          <label class="consent"><input type="checkbox" name="Accord parental" value="Oui" required><span>J'autorise LB Sport à étudier cette demande pour la joueuse et à me contacter. <span class="req">*</span></span></label>
+        </fieldset>
+
+        <fieldset class="fs" data-for="entreprise" hidden>
+          <legend><span>03</span><b>Ton entreprise</b></legend>
+          <div class="field"><label for="e-nom">Nom de l'entreprise <span class="req">*</span></label><input id="e-nom" name="Entreprise" autocomplete="organization" required></div>
+          <div class="field"><label for="e-secteur">Secteur d'activité <span class="req">*</span></label><input id="e-secteur" name="Secteur" required></div>
+          <div class="field"><label for="e-fonction">Ta fonction <span class="req">*</span></label><input id="e-fonction" name="Fonction" autocomplete="organization-title" required></div>
+          <div class="field"><label for="e-site">Site web</label><input id="e-site" type="url" name="Site web" placeholder="https://"></div>
+          <div class="field full"><label>Type de partenariat <span class="req">*</span></label>
+            <div class="checks" data-group="Type de partenariat" data-required>
+              <input type="checkbox" id="e1" value="Sponsoring d'une joueuse"><label for="e1">Sponsoring d'une joueuse</label>
+              <input type="checkbox" id="e2" value="Partenariat avec l'agence"><label for="e2">Partenariat avec l'agence</label>
+              <input type="checkbox" id="e3" value="Dotation en équipement"><label for="e3">Dotation en équipement</label>
+              <input type="checkbox" id="e4" value="Stage ou événement"><label for="e4">Stage ou événement</label>
+              <input type="checkbox" id="e5" value="Contenus et image"><label for="e5">Contenus et image</label>
+              <input type="checkbox" id="e6" value="Autre"><label for="e6">Autre</label>
+            </div>
+          </div>
+          <div class="field"><label for="e-budget">Budget indicatif</label>
+            <select id="e-budget" name="Budget"><option value="">À définir ensemble</option><option>Moins de 1 000 €</option><option>1 000 à 5 000 €</option><option>5 000 à 15 000 €</option><option>Plus de 15 000 €</option><option>Dotation sans budget</option></select>
+          </div>
+          <div class="field"><label for="e-quand">Lancement souhaité</label>
+            <select id="e-quand" name="Lancement"><option value="">Pas encore défini</option><option>Dès que possible</option><option>Dans les 3 mois</option><option>Saison prochaine</option></select>
+          </div>
+          <div class="field full"><label for="e-msg">Ton projet en quelques lignes <span class="req">*</span></label><textarea id="e-msg" name="Projet" required placeholder="Ce que tu imagines, la joueuse ou le public visé, tes attentes"></textarea></div>
+        </fieldset>
+
+        <fieldset class="fs" data-for="club" hidden>
+          <legend><span>03</span><b>Ton club</b></legend>
+          <div class="field"><label for="k-nom">Club ou structure <span class="req">*</span></label><input id="k-nom" name="Club" required></div>
+          <div class="field"><label for="k-fonction">Ta fonction <span class="req">*</span></label><input id="k-fonction" name="Fonction au club" placeholder="Ex. coach, directeur sportif, recruteur" required></div>
+          <div class="field"><label for="k-niv">Niveau du club <span class="req">*</span></label>
+            <select id="k-niv" name="Niveau du club" required><option value="">Choisir</option><option>Arkema Première Ligue</option><option>Seconde Ligue</option><option>D3 Féminine</option><option>Régional</option><option>District</option><option>Futsal</option><option>Étranger</option></select>
+          </div>
+          <div class="field"><label for="k-quand">Échéance</label>
+            <select id="k-quand" name="Échéance"><option value="">Pas encore définie</option><option>Dès que possible</option><option>Mercato d'hiver</option><option>Saison prochaine</option></select>
+          </div>
+          <div class="field full"><label>Postes recherchés</label>
+            <div class="checks" data-group="Postes recherchés">
+              <input type="checkbox" id="k1" value="Gardienne"><label for="k1">Gardienne</label>
+              <input type="checkbox" id="k2" value="Défenseuse"><label for="k2">Défenseuse</label>
+              <input type="checkbox" id="k3" value="Milieu"><label for="k3">Milieu</label>
+              <input type="checkbox" id="k4" value="Attaquante"><label for="k4">Attaquante</label>
+            </div>
+          </div>
+          <div class="field"><label for="k-age">Catégorie ou âge visé</label><input id="k-age" name="Âge visé" placeholder="Ex. U19 ou seniors"></div>
+          <div class="field"><label for="k-joueuse">Une joueuse de l'agence en particulier ?</label>
+            <select id="k-joueuse" name="Joueuse visée"><option value="">Non, je cherche un profil</option>
+                <option>Esther Litho</option>
+                <option>Ginette Mbele</option>
+                <option>Doreen Norden</option>
+                <option>Diore Saïd</option>
+                <option>Nogo Meïté</option>
+                <option>Anne Moukoko</option>
+                <option>Nasrine Benrahma</option>
+                <option>Léa Lukenga</option>
+                <option>Kevany Lubela</option>
+                <option>Olivia Bilie</option>
+                <option>Lauren</option>
+            </select>
+          </div>
+          <div class="field full"><label for="k-msg">Ta demande <span class="req">*</span></label><textarea id="k-msg" name="Demande club" required></textarea></div>
+        </fieldset>
+
+        <fieldset class="fs" data-for="media" hidden>
+          <legend><span>03</span><b>Ton média</b></legend>
+          <div class="field"><label for="m-nom">Nom du média <span class="req">*</span></label><input id="m-nom" name="Média" required></div>
+          <div class="field"><label for="m-type">Type de demande <span class="req">*</span></label>
+            <select id="m-type" name="Type de demande" required><option value="">Choisir</option><option>Interview</option><option>Reportage</option><option>Photos</option><option>Podcast</option><option>Autre</option></select>
+          </div>
+          <div class="field"><label for="m-joueuse">Joueuse concernée</label>
+            <select id="m-joueuse" name="Joueuse concernée"><option value="">L'agence LB Sport</option>
+                <option>Esther Litho</option>
+                <option>Ginette Mbele</option>
+                <option>Doreen Norden</option>
+                <option>Diore Saïd</option>
+                <option>Nogo Meïté</option>
+                <option>Anne Moukoko</option>
+                <option>Nasrine Benrahma</option>
+                <option>Léa Lukenga</option>
+                <option>Kevany Lubela</option>
+                <option>Olivia Bilie</option>
+                <option>Lauren</option>
+            </select>
+          </div>
+          <div class="field"><label for="m-date">Date limite</label><input id="m-date" type="date" name="Date limite"></div>
+          <div class="field full"><label for="m-msg">Ta demande <span class="req">*</span></label><textarea id="m-msg" name="Demande média" required></textarea></div>
+        </fieldset>
+
+        <fieldset class="fs">
+          <legend><span id="last-n">05</span><b>Pour finir</b></legend>
+          <div class="field"><label for="f-src">Comment as tu connu LB Sport ?</label>
+            <select id="f-src" name="Source"><option value="">Choisir</option><option>Instagram</option><option>TikTok</option><option>Bouche à oreille</option><option>Par un club</option><option>Par une joueuse</option><option>Événement</option><option>Autre</option></select>
+          </div>
+          <div class="field"><label for="f-rdv">Tu veux aussi un rendez vous ?</label>
+            <select id="f-rdv" name="Rendez vous"><option>Non, une réponse écrite suffit</option><option>Oui, par téléphone</option><option>Oui, en visio</option><option>Oui, en face à face</option></select>
+          </div>
+          <div class="field full"><label for="f-msg">Autre chose à nous dire ?</label><textarea id="f-msg" name="Message"></textarea></div>
+          <label class="consent"><input type="checkbox" name="Consentement" value="Oui" required><span>J'accepte que LB Sport utilise ces informations pour traiter ma demande et me recontacter. Elles ne sont jamais revendues. <span class="req">*</span></span></label>
+        </fieldset>
+
+        <div class="form-foot">
+          <small id="c-hint" aria-live="polite">Réponse de l'équipe sous 48 heures.</small>
+          <button class="btn" type="submit">Envoyer ma demande <svg><use href="#arrow"/></svg></button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-big" aria-hidden="true">LB Sport</p>
+    <div class="foot-row">
+      <a class="brand" href="index.html"><svg class="crest"><use href="#crest"/></svg><b>LB SPORT</b></a>
+      <nav aria-label="Pied de page">
+        <a href="index.html#agence">L'agence</a>
+        <a href="index.html#expertise">Pack LB</a>
+        <a href="joueuses.html">Joueuses</a>
+        <a href="affiches.html">Affiches</a>
+        <a href="media.html">Médias</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+      <small>© 2026 LB Sport · lbsports.fr</small>
+    </div>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+<script src="js/contact.js"></script>
